@@ -15,7 +15,6 @@ JavaScript · React · Node.js · HTML · CSS · Git · GitHub
 
 ## Featured Projects
 
-- [Kebena Woreda](https://github.com/sudkedir1/updated-kebena-woreda)
 - Add a project description and live demo link
 
 ## GitHub Activity
